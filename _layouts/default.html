@@ -11,17 +11,35 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     {% include head-custom.html %}
+    <style>
+      /* Two-column lists: content on the left, date on the right */
+      .dated > li { position: relative; padding-right: 11rem; margin-bottom: 0.6em; }
+      .dated .date { position: absolute; top: 0; right: 0; width: 10rem; text-align: right; white-space: nowrap; color: #606c71; }
+      @media (max-width: 42em) {
+        .dated > li { padding-right: 0; }
+        .dated .date { position: static; display: block; width: auto; text-align: left; }
+      }
+    </style>
   </head>
   <body>
     <a id="skip-to-content" href="#content">Skip to the content.</a>
 
     <header class="page-header" role="banner">
+      {% if page.headshot %}
+      <div style="display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 2rem;">
+        <img src="{{ page.headshot | relative_url }}" alt="Headshot of {{ site.title }}" style="width: 180px; max-width: 50%; border-radius: 6px;">
+        <div style="text-align: left;">
+      {% endif %}
       <h1 class="project-name">{{ site.title }}</h1>
       <h2 class="project-tagline">{{ site.description }}</h2>
       <a href="{{ '/' | relative_url }}" class="btn">Home</a>
       <a href="{{ '/research/' | relative_url }}" class="btn">Research</a>
       <a href="{{ '/talks/' | relative_url }}" class="btn">Talks</a>
       <a href="{{ '/activities/' | relative_url }}" class="btn">Activities</a>
+      {% if page.headshot %}
+        </div>
+      </div>
+      {% endif %}
     </header>
 
     <main id="content" class="main-content" role="main">

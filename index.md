@@ -1,9 +1,8 @@
 ---
 layout: default
 title: Home
+headshot: /headshot.jpg
 ---
-
-<img src="headshot.jpg" alt="Headshot of David K. Johnson" style="float: left; width: 200px; max-width: 40%; margin: 0 1.5em 1em 0; border-radius: 6px;">
 
 <div style="line-height: 1.8;">
 <div style="display: flex; align-items: center; gap: 0.5em;"><svg height="16" width="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1.75 2h12.5c.966 0 1.75.784 1.75 1.75v8.5A1.75 1.75 0 0 1 14.25 14H1.75A1.75 1.75 0 0 1 0 12.25v-8.5C0 2.784.784 2 1.75 2ZM1.5 12.251c0 .138.112.25.25.25h12.5a.25.25 0 0 0 .25-.25V5.809L8.38 9.397a.75.75 0 0 1-.76 0L1.5 5.809v6.442Zm13-8.181v-.32a.25.25 0 0 0-.25-.25H1.75a.25.25 0 0 0-.25.25v.32L8 7.88Z"/></svg><span>djohn225 at uwo dot ca</span></div>
@@ -14,8 +13,5 @@ I am an MSc candidate in applied mathematics at the University of Western Ontari
 
 I am interested in numerical algebraic geometry and real algebraic geometry with a focus on applications in the sciences.
 
-[My Bachelors Honors thesis](https://drive.google.com/file/d/1m8yJav-w_aURQP7UFeIMqG_MYLr6_rT3/view?usp=sharing), which I completed under the supervision of Taylor Brysiewicz, discusses a circular variation on the orchard-planting problem and an application arising from a classical problem in numerical algebraic geometry.
 
 [CV](cv.pdf)
-
-<div style="clear: both;"></div>
