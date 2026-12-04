@@ -6,8 +6,8 @@ permalink: /activities/
 
 ## Upcoming
 
-- Speaker at the Session on Applied and Computational Algebraic Geometry, CMS Winter Meeting, Montreal <span class="date">Dec 11-14, 2026</span>
-- Speaker at the Special Session on Numerical Algebraic Geometry, JMM, Chicago <span class="date">Jan 13-15, 2027</span>
+- Speaker at the [Session on Applied and Computational Algebraic Geometry](https://www2.cms.math.ca/Events/winter26/abs/aca2#dj), CMS Winter Meeting, Montreal <span class="date">Dec 11-14, 2026</span>
+- Speaker at the [Special Session on Numerical Algebraic Geometry](https://meetings.ams.org/math/jmm2027/meetingapp.cgi/Paper/66932), JMM, Chicago <span class="date">Jan 13-15, 2027</span>
 - Graduate Fellow at IPAM for [Long Program on NAG and Correlated Electrons](https://www.ipam.ucla.edu/programs/long-programs/numerical-algebraic-geometry-and-correlated-electrons-generalized-grassmannians-response-functions-and-excited-states/) <span class="date">Mar 8-Jun 11, 2027</span>
 - Speaker at the [Numerical Algebraic Geometry Workshop](https://www.ipam.ucla.edu/programs/workshops/workshop-i-numerical-algebraic-geometry/), IPAM, Los Angeles <span class="date">Mar 30-Apr 2, 2027</span>
 {: .dated}
